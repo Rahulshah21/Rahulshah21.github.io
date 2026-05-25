@@ -1,121 +1,408 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Rahul Shah | Modern Portfolio</title>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
-<style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
-body{background:#0f172a;color:#fff}
-
-/* HERO */
-.hero{
-  height:100vh;
-  display:flex;
-  flex-direction:column;
-  justify-content:center;
-  align-items:center;
-  text-align:center;
-  background:linear-gradient(135deg,#2563eb,#7c3aed);
-}
-.hero img{
-  width:180px;
-  border-radius:50%;
-  box-shadow:0 10px 30px rgba(0,0,0,0.4);
-  margin-bottom:20px;
-}
-.hero h1{font-size:42px;font-weight:600}
-.hero p{opacity:0.9;margin-top:5px}
-.btn{
-  margin-top:20px;
-  padding:12px 25px;
-  background:#fff;
-  color:#000;
-  border-radius:30px;
-  text-decoration:none;
-  font-weight:500;
-  transition:0.3s;
-}
-.btn:hover{transform:scale(1.05)}
-
-/* SECTION */
-.section{padding:70px 20px;text-align:center}
-.section h2{font-size:32px;margin-bottom:30px}
-
-/* PROJECT GRID */
-.grid{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-  gap:25px;
-}
-.box{
-  background:#1e293b;
-  padding:25px;
-  border-radius:20px;
-  transition:0.3s;
-  box-shadow:0 10px 20px rgba(0,0,0,0.3);
-}
-.box:hover{
-  transform:translateY(-10px);
-}
-f
-/* CONTACT */
-.contact p{margin:10px 0}
-.contact a{color:#38bdf8;text-decoration:none}
-
-footer{
-  text-align:center;
-  padding:20px;
-  background:#020617;
-  font-size:14px;
-  opacity:0.7;
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rahul Kumar Shah — BCA Student & Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Mono:wght@300;400;500&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<!-- HERO -->
-<div class="hero">
-  <img src="/rahul.jpeg" alt="Rahul Shah">
-  <h1>Rahul Shah</h1>
-  <p>Creative Web Developer</p>
-  <a href="#contact" class="btn">Hire Me</a>
-</div>
+  <!-- CUSTOM CURSOR -->
+  <div class="cursor cursor-dot" id="cursorDot"></div>
+  <div class="cursor cursor-ring" id="cursorRing"></div>
 
-<!-- ABOUT -->
-<div class="section">
-  <h2>About Me</h2>
-  <p>I am a passionate developer who creates modern, responsive and user-friendly websites. I focus on clean UI, performance and attractive design.</p>
-</div>
-
-<!-- PROJECTS -->
-<div class="section">
-  <h2>My Projects</h2>
-  <div class="grid">
-    <div class="box">
-      <h3>Portfolio Website</h3>
-      <p>Modern responsive portfolio using HTML, CSS and animations.</p>
+  <!-- ═══════════════════════════════════════
+       NAVBAR
+  ═══════════════════════════════════════ -->
+  <nav id="navbar">
+    <a href="#" class="logo">Rahul<span>Kumar</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about-section">About</a></li>
+      <li><a href="#education-section">Education</a></li>
+      <li><a href="#certs-section">Certifications</a></li>
+      <li><a href="#skills-section">Skills</a></li>
+      <li><a href="#contact-section">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
     </div>
-    <div class="box">
-      <h3>Bus Review System</h3>
-      <p>Web application to review and rate bus services with user feedback.</p>
+  </nav>
+
+  <!-- ═══════════════════════════════════════
+       HERO
+  ═══════════════════════════════════════ -->
+  <section class="hero hero-centered" id="home">
+    <div class="hero-bg">
+      <div class="hero-bg-grid"></div>
+      <div class="hero-bg-radial"></div>
+    </div>
+
+    <div class="hero-center">
+      <p class="hero-eyebrow">Portfolio Site</p>
+
+      <div class="hero-avatar">
+        <div class="hero-avatar-ring"></div>
+        <img src="rahul.jpeg" alt="Rahul Kumar Shah" onerror="this.style.display='none'; this.parentElement.innerHTML+='<div class=\'avatar-fallback\'>👤</div>'">
+      </div>
+
+      <h1 class="hero-name hero-name-center">
+        Rahul Kumar <em>Shah</em>
+      </h1>
+      <p class="hero-role hero-role-center">
+        BCA Student &amp; Developer&nbsp;&nbsp;·&nbsp;&nbsp;AI Learner<br>
+        IKGPTU, Punjab&nbsp;&nbsp;·&nbsp;&nbsp;Open to Work
+      </p>
+      <div class="hero-cta hero-cta-center">
+        <a href="#contact-section" class="btn-gold">Get in Touch</a>
+        <a href="https://www.linkedin.com/in/rahul-kumar-shah-4b2b94309/" target="_blank" class="btn-outline">LinkedIn Profile</a>
+      </div>
+
+      <div class="hero-stats hero-stats-center">
+        <div class="stat">
+          <span class="stat-num">3</span>
+          <span class="stat-label">Years Study</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">2+</span>
+          <span class="stat-label">Certifications</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">∞</span>
+          <span class="stat-label">Ambition</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-hint">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ═══════════════════════════════════════
+       ABOUT
+  ═══════════════════════════════════════ -->
+  <div id="about-section" style="background: var(--ink);">
+    <div class="section">
+      <div class="section-header reveal">
+        <div>
+          <p class="section-label">01 — About</p>
+          <h2 class="section-title">Who <em>I Am</em></h2>
+        </div>
+        <span class="section-number">01</span>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>I'm a <strong>BCA student</strong> at I. K. Gujral Punjab Technical University (IKGPTU), driven by a deep curiosity for technology, design, and how the two intersect.</p>
+          <p>My interests span across <strong>UI/UX design</strong>, software engineering, and the evolving landscape of <strong>Artificial Intelligence</strong>. I believe the best solutions are born at the crossroads of creativity and technical precision.</p>
+          <p>Currently open to <strong>on-site, hybrid, and remote</strong> opportunities where I can contribute, learn, and grow alongside talented teams.</p>
+          <div class="about-quote">
+            <blockquote>"Technology is the brush — design is the art."</blockquote>
+          </div>
+        </div>
+
+        <div class="about-info-card reveal">
+          <div class="info-row">
+            <span class="info-key">Name</span>
+            <span class="info-val">Rahul Kumar Shah</span>
+          </div>
+          <div class="info-row">
+            <span class="info-key">Education</span>
+            <span class="info-val">BCA, IKGPTU</span>
+          </div>
+          <div class="info-row">
+            <span class="info-key">Location</span>
+            <span class="info-val">Punjab, India</span>
+          </div>
+          <div class="info-row">
+            <span class="info-key">Graduation</span>
+            <span class="info-val">2025</span>
+          </div>
+          <div class="info-row">
+            <span class="info-key">Focus Areas</span>
+            <span class="info-val">AI · Design · Engineering</span>
+          </div>
+          <div class="info-row">
+            <span class="info-key">Availability</span>
+            <span class="info-val">Open to Work ✦</span>
+          </div>
+          <div class="info-row">
+            <span class="info-key">Work Mode</span>
+            <span class="info-val">On-site / Hybrid / Remote</span>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
-</div>
 
-<!-- CONTACT -->
-<div class="section contact" id="contact">
-  <h2>Contact Me</h2>
-  <p>📞 6205292725</p>
-  <p>📧 rahulshah123shah@gmail.com</p>
-  <p><a href="https://www.instagram.com/rahul_shah0320?igsh=anhwa2sxaXR1cTFv" target="_blank">Instagram</a></p>
-  <p><a href="https://www.facebook.com/rahul.shah.731000" target="_blank">Facebook</a></p>
-</div>
+  <div class="divider"></div>
 
-<footer>
-  © 2026 Rahul Shah | All Rights Reserved
-</footer>
+  <!-- ═══════════════════════════════════════
+       EDUCATION
+  ═══════════════════════════════════════ -->
+  <div id="education-section" style="background: var(--ink-soft);">
+    <div class="section">
+      <div class="section-header reveal">
+        <div>
+          <p class="section-label">02 — Education</p>
+          <h2 class="section-title">Academic <em>Journey</em></h2>
+        </div>
+        <span class="section-number">02</span>
+      </div>
+
+      <div class="edu-timeline">
+        <div class="edu-item reveal">
+          <p class="edu-tag">2022 — 2025</p>
+          <h3 class="edu-degree">Bachelor of Computer Applications</h3>
+          <p class="edu-school">I. K. Gujral Punjab Technical University (IKGPTU) · Punjab, India</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- ═══════════════════════════════════════
+       CERTIFICATIONS
+  ═══════════════════════════════════════ -->
+  <div id="certs-section" style="background: var(--ink);">
+    <div class="section">
+      <div class="section-header reveal">
+        <div>
+          <p class="section-label">03 — Certifications</p>
+          <h2 class="section-title">Licenses &amp; <em>Credentials</em></h2>
+        </div>
+        <span class="section-number">03</span>
+      </div>
+
+      <div class="cert-grid">
+        <div class="cert-item reveal">
+          <div class="cert-icon-wrap">🤖</div>
+          <h3 class="cert-name">AI Appreciate Badge — AI For All</h3>
+          <p class="cert-issuer">CBSE and Intel</p>
+          <p class="cert-date">Issued July 2025</p>
+          <a href="#" class="cert-link">
+            Verify Credential
+            <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M1 11L11 1M11 1H3M11 1V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+
+        <div class="cert-item reveal">
+          <div class="cert-icon-wrap">⭐</div>
+          <h3 class="cert-name">Brand Champion Program</h3>
+          <p class="cert-issuer">Internshala Trainings</p>
+          <p class="cert-date">Completed 2024</p>
+          <a href="#" class="cert-link">
+            View Details
+            <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M1 11L11 1M11 1H3M11 1V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- ═══════════════════════════════════════
+       SKILLS
+  ═══════════════════════════════════════ -->
+  <div id="skills-section" style="background: var(--ink-soft);">
+    <div class="section">
+      <div class="section-header reveal">
+        <div>
+          <p class="section-label">04 — Skills</p>
+          <h2 class="section-title">What <em>I Do</em></h2>
+        </div>
+        <span class="section-number">04</span>
+      </div>
+
+      <div class="skills-list">
+        <div class="skill-item reveal">
+          <div class="skill-num">01</div>
+          <h3 class="skill-title">Design</h3>
+          <p class="skill-desc">Creating intuitive, visually refined interfaces through UI/UX design principles and creative problem solving.</p>
+          <div class="skill-tags">
+            <span class="tag">UI / UX</span>
+            <span class="tag">Visual Design</span>
+            <span class="tag">Prototyping</span>
+          </div>
+        </div>
+
+        <div class="skill-item reveal">
+          <div class="skill-num">02</div>
+          <h3 class="skill-title">Engineering</h3>
+          <p class="skill-desc">Building reliable software with a focus on technical architecture, system design, and clean code fundamentals.</p>
+          <div class="skill-tags">
+            <span class="tag">Software Dev</span>
+            <span class="tag">Architecture</span>
+            <span class="tag">Web</span>
+          </div>
+        </div>
+
+        <div class="skill-item reveal">
+          <div class="skill-num">03</div>
+          <h3 class="skill-title">AI &amp; Learning</h3>
+          <p class="skill-desc">Actively exploring artificial intelligence concepts, tools, and applications in modern product development.</p>
+          <div class="skill-tags">
+            <span class="tag">AI Concepts</span>
+            <span class="tag">Prompt Design</span>
+            <span class="tag">Research</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- ═══════════════════════════════════════
+       CONTACT
+  ═══════════════════════════════════════ -->
+  <div id="contact-section" style="background: var(--ink);">
+    <div class="section">
+      <div class="section-header reveal">
+        <div>
+          <p class="section-label">05 — Contact</p>
+          <h2 class="section-title">Let's <em>Connect</em></h2>
+        </div>
+        <span class="section-number">05</span>
+      </div>
+
+      <div class="contact-wrap">
+        <div class="contact-left reveal">
+          <p class="big-text">Have an <em>opportunity</em> in mind?</p>
+          <p>I'm always open to new conversations — whether it's a job opportunity, a collaboration, or simply a chat about technology and design. Reach out anytime.</p>
+          <a href="mailto:rahulshah123shah@gmail.com" class="btn-gold">Send a Message</a>
+        </div>
+
+        <div class="reveal">
+          <div class="contact-items">
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <i class="fas fa-phone"></i>
+              </div>
+              <div class="contact-item-content">
+                <p class="contact-item-label">Phone</p>
+                <p class="contact-item-val"><a href="tel:6205292725">+91 62052 92725</a></p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div class="contact-item-content">
+                <p class="contact-item-label">Email</p>
+                <p class="contact-item-val"><a href="mailto:rahulshah123shah@gmail.com">rahulshah123shah@gmail.com</a></p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <i class="fab fa-linkedin"></i>
+              </div>
+              <div class="contact-item-content">
+                <p class="contact-item-label">LinkedIn</p>
+                <p class="contact-item-val"><a href="https://www.linkedin.com/in/rahul-kumar-shah-4b2b94309/" target="_blank">rahul-kumar-shah-4b2b94309</a></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="social-row">
+            <a href="https://www.linkedin.com/in/rahul-kumar-shah-4b2b94309/" target="_blank" class="social-btn" title="LinkedIn">
+              <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="https://www.instagram.com/rahul_shah0320?igsh=anhwa2sxaXR1cTFv" target="_blank" class="social-btn" title="Instagram">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://www.facebook.com/rahul.shah.731000" target="_blank" class="social-btn" title="Facebook">
+              <i class="fab fa-facebook"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+      <p class="footer-copy">&copy; 2026 Rahul Kumar Shah — All rights reserved</p>
+      <p class="footer-badge">Open to Work</p>
+    </footer>
+  </div>
+
+  <!-- ═══════════════════════════════════════
+       SCRIPTS
+  ═══════════════════════════════════════ -->
+  <script>
+    /* ── CUSTOM CURSOR ── */
+    const dot  = document.getElementById('cursorDot');
+    const ring = document.getElementById('cursorRing');
+    let mx = 0, my = 0, rx = 0, ry = 0;
+
+    document.addEventListener('mousemove', e => {
+      mx = e.clientX; my = e.clientY;
+      dot.style.left  = mx + 'px';
+      dot.style.top   = my + 'px';
+    });
+
+    (function animRing() {
+      rx += (mx - rx) * 0.12;
+      ry += (my - ry) * 0.12;
+      ring.style.left = rx + 'px';
+      ring.style.top  = ry + 'px';
+      requestAnimationFrame(animRing);
+    })();
+
+    /* ── NAVBAR SCROLL ── */
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 50);
+    });
+
+    /* ── HAMBURGER ── */
+    const ham     = document.getElementById('hamburger');
+    const navList = document.getElementById('navLinks');
+    ham.addEventListener('click', () => {
+      navList.classList.toggle('mobile-open');
+    });
+    navList.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      navList.classList.remove('mobile-open');
+    }));
+
+    /* ── SMOOTH SCROLL ── */
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        const t = document.querySelector(a.getAttribute('href'));
+        if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth' }); }
+      });
+    });
+
+    /* ── REVEAL ON SCROLL ── */
+    const revealEls = document.querySelectorAll('.reveal');
+    const revealObs = new IntersectionObserver(entries => {
+      entries.forEach((en, i) => {
+        if (en.isIntersecting) {
+          setTimeout(() => en.target.classList.add('visible'), i * 80);
+          revealObs.unobserve(en.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    revealEls.forEach(el => revealObs.observe(el));
+  </script>
 
 </body>
 </html>
